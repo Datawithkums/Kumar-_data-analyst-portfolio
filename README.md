@@ -1,112 +1,66 @@
-# Kumar Surya Mani | Data Analyst Portfolio
+# Kumar Surya Mani | Data Analyst & Business Analyst
 
-### Turning Data into Insights. Insights into Business Decisions.
+### Turning Messy Data into Clear Business Decisions & Revenue Insights
 
-I am a data-driven professional with a background in Information Technology and experience in process-oriented operations, data validation, and quality-focused workflows. I am building on this foundation to solve business problems through data analytics, structured analysis, and actionable reporting.
+Data & Business Analyst with **3.5+ years of corporate operations and data validation experience at NTT DATA** (KYC & RCL workflows), combined with hands-on business management experience operating **SKIFFLO** in Coimbatore. 
 
-My portfolio focuses on practical analytics projects that demonstrate how data can be transformed into meaningful insights using SQL, Python, Microsoft Excel, and Power BI.
-
-## 👨‍💻 Professional Profile
-
-My professional background in process operations and data validation has helped me develop an analytical mindset, attention to detail, and an understanding of data accuracy and operational workflows.
-
-I am focused on applying these strengths to business intelligence, reporting, data quality analysis, and evidence-based decision-making.
-
-## 🛠️ Technical Skills
-
-- **SQL:** MySQL, querying, filtering, aggregations, joins, and analytical queries
-- **Python:** Pandas, data manipulation, and exploratory data analysis
-- **Microsoft Excel:** Data analysis, formulas, PivotTables, and reporting
-- **Power BI:** Data transformation, data modeling, KPI reporting, and dashboards
-- **Data Analytics:** Data cleaning, validation, trend analysis, discrepancy identification, and business insights
-
-*Skills are being developed and demonstrated through hands-on learning and portfolio projects.*
-
-## 📊 Featured Portfolio Projects
-
-### 1. Restaurant Business Analysis — MySQL
-
-**Objective:** Analyze restaurant data to identify pricing patterns, customer rating trends, cuisine categories, city-level distribution, and online delivery availability.
-
-**Key Analysis:**
-- Dataset overview and data quality checks
-- City-wise restaurant distribution
-- Restaurant rating and price range analysis
-- Average cost analysis by currency
-- Cuisine popularity and average ratings
-- Online delivery availability and rating comparison
-- Top restaurants by customer votes
-
-**Tools:** MySQL, SQL, MySQL Workbench, GitHub
-
-**Deliverables:**
-- 10 documented business analyses
-- SQL queries in `zomato_analysis.sql`
-- Business insights and methodology notes
-- MySQL query result screenshots
-
-**Status:** Completed — initial SQL analysis and result verification completed.
-
-**Project Files:** [View Zomato SQL Analysis](projects/zomato-analysis/README.md)
-
-
-
-### 2. Sales Performance & KPI Analysis
-
-**Objective:** Evaluate sales performance and identify trends, product opportunities, and key business metrics.
-
-**Planned deliverables:**
-- Sales and revenue analysis
-- Product and category performance
-- Monthly trend analysis
-- KPI dashboard and business recommendations
-
-**Tools:** Excel, SQL, Power BI
-
-**Status:** Planned
-
-### 3. Data Quality & Reconciliation Analysis
-
-**Objective:** Identify missing values, duplicate records, inconsistencies, and reconciliation exceptions in structured datasets.
-
-**Planned deliverables:**
-- Data quality assessment
-- Record validation and exception analysis
-- SQL or Python-based checks
-- Summary of findings and recommendations
-
-**Tools:** SQL, Python, Pandas, Excel
-
-**Status:** Planned
-
-## 💼 Professional Strengths
-
-- Data accuracy and validation
-- Attention to detail
-- Process and workflow understanding
-- Structured problem-solving
-- Analytical thinking
-- Clear documentation and reporting
-
-## 🎯 Career Focus
-
-I am focused on Data Analyst and Business Intelligence opportunities where I can combine my existing professional experience with technical analytics skills to support operational improvements and informed business decisions.
-
-## 📁 Portfolio Approach
-
-Each completed project will include:
-- Business problem and objectives
-- Dataset description and data quality checks
-- SQL queries or Python analysis
-- Key findings supported by actual results
-- Visualizations or dashboards where applicable
-- Business recommendations and documentation
-
-## 📫 Connect
-
-- **GitHub:** https://github.com/datawithkums
-- **LinkedIn:** https://www.linkedin.com/in/kumar-surya-94b993142/?isSelfProfile=true
+I help businesses clean messy data, automate recurring reporting, reconcile financial/operational records, and build actionable KPI dashboards using **SQL, Python, Microsoft Excel, and Power BI**.
 
 ---
 
-*This portfolio is continuously evolving as I develop and document practical data analytics projects.*
+## What I Do (For Hiring Teams & Freelance Clients)
+
+- **Excel Automation & Reporting Rescue:** Cleaning, deduplicating, and automating manual spreadsheets with formulas and PivotTables to save hours every week.
+- **KPI & Sales Dashboards (Power BI / Excel):** Single-page executive views tracking revenue, margins, customer retention, and monthly trends.
+- **Data Quality & Reconciliation Audits:** Matching invoices, orders, and payment/UPI logs using SQL and Python (Pandas) to flag mismatches and prevent revenue leakage.
+
+---
+
+## Technical Stack
+
+- **SQL:** MySQL, MySQL Workbench — querying, joins, CTEs, aggregations, and business analysis
+- **Python:** Pandas — data cleaning, reconciliation scripts, and exploratory data analysis (EDA)
+- **Microsoft Excel:** Advanced formulas, PivotTables, data validation, and automated reporting
+- **Power BI:** Data transformation (Power Query), data modeling, KPI tracking, and interactive dashboards
+
+---
+
+## Featured Portfolio Projects
+
+### 1. Restaurant Business Analysis — MySQL *(Completed)*
+**Business Problem:** Evaluating how pricing tiers, cuisines, city distribution, and online delivery availability impact ratings and customer demand.  
+**Key Deliverables:**
+- 10 documented business queries in `zomato_analysis.sql`
+- Data quality checks, pricing-vs-rating analysis, and delivery comparisons
+- Verified MySQL Workbench outputs and methodology notes  
+
+**Tools:** MySQL, SQL, MySQL Workbench  
+**Project Files:** [View Zomato SQL Analysis](projects/zomato-analysis/README.md)
+
+### 2. Sales Performance & KPI Dashboard *(In Progress)*
+**Business Problem:** Identifying revenue leaks, top-performing categories, and monthly sales trends for decision-makers.  
+**Deliverables:** SQL data cleaning scripts, automated Excel summary, and an interactive 1-page Power BI KPI dashboard.  
+**Tools:** Excel, SQL, Power BI
+
+### 3. Data Quality & Reconciliation Audit *(In Progress)*
+**Business Problem:** Leveraging KYC/RCL validation principles to detect missing records, duplicate entries, and billing/payment mismatches.  
+**Deliverables:** Automated Python (Pandas) validation script, exception flags, and executive reconciliation summary.  
+**Tools:** SQL, Python (Pandas), Excel
+
+---
+
+## Professional Background
+
+- **Founder & Operations Lead — SKIFFLO** (Coimbatore)  
+  Hands-on tracking of daily order volume, pricing, turnaround times, and customer retention.
+- **RCL Process Associate & KYC Analyst — NTT DATA** *(2018 – 2021)*  
+  3.5+ years specializing in data validation, compliance checks, exception handling, and quality-focused operational workflows.
+
+---
+
+## Connect & Collaborate
+
+Open to **Data Analyst / Business Analyst roles (Coimbatore & Remote — Immediate Joiner)** and **Freelance Analytics Projects**.
+
+- **GitHub:** https://github.com/Datawithkums
+- **LinkedIn:** https://www.linkedin.com/in/kumar-surya-94b993142/
